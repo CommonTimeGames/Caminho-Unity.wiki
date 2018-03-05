@@ -8,4 +8,14 @@ In Unity, the engine and your dialogue files are loaded as TextAssets from the R
 
 * All Dialogue files should end in *.txt. Otherwise Unity won't include them in your project.
 
+* Assuming your dialogue file "hello.txt" is in **Resources/Dialogues**, you can load it by calling:
+
+```csharp
+using Caminho;
+...
+var engine = new CaminhoEngine();
+engine.Initialize();
+engine.start("hello")
+```
+
 Other than that, the syntax for creating dialogue files is identical.
